@@ -1,0 +1,7 @@
+print("===== STUDENT INFORMATION =====")
+print("Name: Your John Gabriel Munsayac")
+print("Age: 18")
+print("Course: BSIT")
+print("Section: SOUTH9")
+print("Address: Bagong Silang, Cabiao, Nueva Ecija")
+print("Favorite Hobby: Watching Movies")
